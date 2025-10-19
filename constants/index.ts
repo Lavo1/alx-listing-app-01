@@ -1,25 +1,27 @@
 import { PropertyProps } from "@/interfaces";
 
-export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
+export const PROPERTYLISTINGSAMPLE = [
   {
-    name: "Villa Ocean Breeze",
-    address: { state: "Seminyak", city: "Bali", country: "Indonesia" },
-    rating: 4.89,
-    category: ["Luxury Villa", "Pool", "Free Parking"],
-    price: 3200,
-    offers: { bed: "3", shower: "3", occupants: "4-6" },
-    image: "https://example.com/image1.jpg",
-    discount: ""
+    name: "Modern Apartment",
+    rating: 4.8,
+    address: { city: "Cape Town", country: "South Africa" },
+    image: "/images/apartment1.jpg",
+    description: "A beautiful modern apartment near the beach.",
+    category: ["WiFi", "Kitchen", "Air conditioning", "Washer"],
+    price: 120,
+    reviews: [
+      {
+        name: "Jane Doe",
+        avatar: "/images/avatar1.jpg",
+        rating: 5,
+        comment: "Amazing stay! Highly recommend.",
+      },
+      {
+        name: "John Smith",
+        avatar: "/images/avatar2.jpg",
+        rating: 4,
+        comment: "Great location and clean rooms.",
+      },
+    ],
   },
-  {
-    name: "Mountain Escape Chalet",
-    address: { state: "Aspen", city: "Colorado", country: "USA" },
-    rating: 4.7,
-    category: ["Mountain View", "Fireplace", "Self Checkin"],
-    price: 1800,
-    offers: { bed: "4", shower: "2", occupants: "5-7" },
-    image: "https://example.com/image2.jpg",
-    discount: "30"
-  },
-  // ... (include all the remaining property objects exactly as given)
 ];
